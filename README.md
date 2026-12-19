@@ -16,14 +16,17 @@ I take a trained model and put it behind an API that a real system can call.
 ### Currently building
 
 **ML inference platform.** Several disease detection models served behind one API.
-Go and Python.
+Go and FastAPI.
 
-**Mail tracking system.** Dispatch and tracking backend for mail moving between
-branches. FastAPI, PostgreSQL.
+**Mail tracking system.** Tracks mail moving between a company's branch offices,
+with confirmed handovers at every stop and live driver routes. FastAPI, PostgreSQL,
+Redis.
 
 ### Working with
 
-Python · FastAPI · PostgreSQL · Docker
+**Machine learning:** Python · TensorFlow · Keras · scikit-learn · SHAP · LIME
+
+**Backend:** FastAPI · PostgreSQL · Docker
 
 ### Learning now
 
@@ -31,4 +34,4 @@ Go · Redis
 
 ### On the roadmap
 
-CI/CD · AWS · Kubernetes · Observability · Kafka
+PyTorch · RAG and LLM applications · CI/CD · AWS · Kubernetes · Observability · Kafka
