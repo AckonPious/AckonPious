@@ -10,8 +10,7 @@ Infection Using a Deep Learning-Based Approach](https://onlinelibrary.wiley.com/
 
 ### What I work on
 
-Backend services, machine learning models, and the work of joining the two.
-I take a trained model and put it behind an API that a real system can call.
+Backend services, machine learning models, and the inference layer between them.
 
 ### Currently building
 
